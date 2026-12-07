@@ -74,6 +74,16 @@
   </developer>
 
   <releases>
+    <release version="1.2.0" date="2026-12-07" urgency="medium">
+      <description>
+        <p>Search, Locate, Examine, Comb</p>
+        <ul>
+          <li>Added Ukranian translations</li>
+          <li>Added a search/find dialog</li>
+        </ul>
+      </description>
+    </release>
+
     <release version="1.1.1" date="2025-06-30" urgency="medium">
       <description>
         <p>Fixes small issues for AppCenter release</p>
